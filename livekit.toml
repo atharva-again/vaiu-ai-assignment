@@ -1,0 +1,10 @@
+name = "vaiu-voice-agent"
+type = "agent"
+agent_name = "vaiu-voice-agent"
+
+[project]
+project = "vaiu-ai-assignment"
+
+[agent]
+dir = "."
+entry = "python -m src.agent.main"
